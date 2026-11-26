@@ -1,0 +1,12 @@
+{
+  "name": "drawio-collab",
+  "version": "1.0.0",
+  "description": "Bidirectional Human-Agent collaboration canvas for Draw.io (.drawio) diagrams with live browser rendering, real-time selection & cursor tracking, instant hot-reload, and pinned shape comments.",
+  "author": {
+    "name": "sque",
+    "url": "https://github.com/sque"
+  },
+  "repository": "https://github.com/sque/drawio-collab",
+  "homepage": "https://github.com/sque/drawio-collab",
+  "license": "MIT"
+}
